@@ -1,14 +1,14 @@
-# Hi, I'm lexnothingness
+﻿# lexnothingness
 
-I build practical automation and internal tooling: the kind that removes repeated clicks, noisy checks, and "we should script this someday" moments.
+I build small machines for messy reality.
 
-Current focus:
+Automation, infrastructure, Windows tooling, monitoring, strange workflows, half-broken systems that still need to work tomorrow. Most of what I do starts as: "this is annoying, fragile, repetitive, or invisible" and ends as a script, dashboard, helper, bridge, or tool that makes the thing behave.
 
-- AI-assisted developer workflows with Codex
-- Windows and PowerShell automation
-- Infrastructure helpers, monitoring, and remote access workflows
-- Small utilities that make work easier to repeat, explain, and hand off
+I like quiet software:
+clear enough to return to,
+boring enough to trust,
+sharp enough to save time.
 
-I like systems that are boring in production, readable in source, and useful on a Tuesday afternoon.
+Right now I am mostly exploring the space between human operations and AI-assisted engineering: Codex, local agents, infrastructure helpers, and tools that make daily technical work less noisy.
 
-Public work is just starting to move in here.
+Public projects are slowly emerging from the dark.
