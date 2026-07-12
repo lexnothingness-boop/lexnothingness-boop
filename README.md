@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm lexnothingness
 
-<!--
-**lexnothingness-boop/lexnothingness-boop** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build practical automation and internal tooling: the kind that removes repeated clicks, noisy checks, and "we should script this someday" moments.
 
-Here are some ideas to get you started:
+Current focus:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- AI-assisted developer workflows with Codex
+- Windows and PowerShell automation
+- Infrastructure helpers, monitoring, and remote access workflows
+- Small utilities that make work easier to repeat, explain, and hand off
+
+I like systems that are boring in production, readable in source, and useful on a Tuesday afternoon.
+
+Public work is just starting to move in here.
