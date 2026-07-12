@@ -1,4 +1,4 @@
-﻿# lexnothingness
+﻿# lex.nothingness
 
 I build small machines for messy reality.
 
